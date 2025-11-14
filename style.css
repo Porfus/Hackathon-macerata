@@ -1,0 +1,60 @@
+/* style.css */
+
+/* Sfondo principale e font */
+.stApp {
+    background-color: #f0f8f0; /* Un verde pastello molto chiaro */
+}
+
+/* Stile per i titoli principali */
+h1 {
+    color: #006400; /* Verde scuro */
+    font-weight: bold;
+}
+
+h2, h3 {
+    color: #2E8B57; /* Verde mare */
+}
+
+/* Stile per il menu nella sidebar */
+.css-1d391kg {
+    background-color: #ffffff;
+    border-right: 2px solid #e0e0e0;
+}
+
+/* Card per contenere gli elementi */
+.card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    margin-top: 20px;
+}
+
+/* Stile per i bottoni */
+.stButton>button {
+    background-color: #2E8B57; /* Verde mare */
+    color: white;
+    border-radius: 10px;
+    border: none;
+    padding: 10px 20px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.stButton>button:hover {
+    background-color: #006400; /* Verde scuro al passaggio del mouse */
+}
+
+/* Stile per l'input di testo */
+.stTextInput>div>div>input {
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+/* Stile per l'expander "Mostra fonti" */
+.stExpander {
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    background-color: #fafafa;
+}
